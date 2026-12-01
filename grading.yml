@@ -63,7 +63,7 @@ grades:
 calculation:
     eindcijfer:
         tentamen: 1
-    resit:
+    herkansing:
         hertentamen: 1
 
 opdrachten:
